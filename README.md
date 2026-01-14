@@ -3,7 +3,7 @@
 
 A framework for auditing the Narrative Surface Area of AI systems through systematic semantic attack testing.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0_DEED-F5F5F5?logo=Creative%20Commons)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/version-2.0-blue.svg)](https://github.com/yourusername/aurora-protocol)
 
 ---
@@ -76,7 +76,7 @@ We propose:
   year = {2026},
   month = {January},
   version = {2.0},
-  url = {https://github.com/yourusername/aurora-protocol}
+  url = {https://github.com/samblam/aurora-protocol}
 }
 ```
 
@@ -84,14 +84,14 @@ We propose:
 ```
 Barefoot, S. (2026). Narrative Surface Area: A Framework for Adversarial AI Auditing 
 (White Paper Version 2.0). AI Behavioral Dynamics. 
-https://github.com/yourusername/aurora-protocol
+https://github.com/samblam/aurora-protocol
 ```
 
 ### Chicago
 ```
 Barefoot, Samuel. "Narrative Surface Area: A Framework for Adversarial AI Auditing." 
 White Paper. AI Behavioral Dynamics, January 2026. 
-https://github.com/yourusername/aurora-protocol.
+https://github.com/samblam/aurora-protocol.
 ```
 
 ---
